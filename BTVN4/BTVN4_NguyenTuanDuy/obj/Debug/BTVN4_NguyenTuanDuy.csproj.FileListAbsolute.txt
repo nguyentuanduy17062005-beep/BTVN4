@@ -1,0 +1,10 @@
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\bin\Debug\BTVN4_NguyenTuanDuy.exe.config
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\bin\Debug\BTVN4_NguyenTuanDuy.exe
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\bin\Debug\BTVN4_NguyenTuanDuy.pdb
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\obj\Debug\BTVN4_NguyenTuanDuy.csproj.AssemblyReference.cache
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\obj\Debug\BTVN4_NguyenTuanDuy.frmQuanLiSinhVien.resources
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\obj\Debug\BTVN4_NguyenTuanDuy.Properties.Resources.resources
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\obj\Debug\BTVN4_NguyenTuanDuy.csproj.GenerateResource.cache
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\obj\Debug\BTVN4_NguyenTuanDuy.csproj.CoreCompileInputs.cache
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\obj\Debug\BTVN4_NguyenTuanDuy.exe
+C:\Users\duy\source\repos\BTVN4\BTVN4_NguyenTuanDuy\obj\Debug\BTVN4_NguyenTuanDuy.pdb
